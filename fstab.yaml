@@ -1,4 +1,4 @@
 mountpoints:
   /:
-    url: https://content.da.live/pnamadobe/exp-cat-nfl
+    url: https://content.da.live/ami2501/nfl-brand-playbook
     type: markup
